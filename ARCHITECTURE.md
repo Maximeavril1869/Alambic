@@ -37,3 +37,7 @@ Score = points × Force. Ordre : base, distillat ou tempo, cartes de gauche à d
 ## Identité visuelle
 
 Mode sombre uniquement. Alambic : vert nuit et cuivre. Foraine : violet et ampoules jaunes. Crescendo : bordeaux et ivoire. Bonus en médaillons ronds, familles de cartes dessinées pour chaque univers. Haut d'écran : réglage de Plan du jour.
+
+## Tactile
+
+Pas de zoom au double appui : style et garde dans le `<head>` de chaque page.

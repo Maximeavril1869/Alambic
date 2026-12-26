@@ -1,5 +1,5 @@
 /* Service worker : met l'application en cache pour jouer hors ligne. */
-var VERSION = '1';      // identique à APP_VERSION dans index.html
+var VERSION = '2';      // identique à APP_VERSION dans index.html
 var CACHE = 'alambic-v' + VERSION;
 var FILES = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'].concat(['contenu.js','moteur.js','vue.js','style.css'].map(function (f) { return './' + f + '?v=' + VERSION; }));
 

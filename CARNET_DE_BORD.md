@@ -9,6 +9,10 @@
 5. Mise en page corrigée sur iPhone (bonus et objets sur une ligne, calcul lisible, dix cartes en main avec épreuve).
 6. Tests passés : moteur, parties complètes dans tous les univers, paquets et aux degrés 1 et 6, reprise après fermeture, parcours au clic dans Chrome en trois tailles d'écran, ouverture hors ligne.
 
+## 2026-12-26 — 2 : plus de zoom au double appui
+
+- Correction : un double appui zoomait l’écran sur iPhone. `touch-action: manipulation` posé sur tous les éléments, et garde sur `touchend` (le second appui est rejoué en clic).
+
 ## À faire
 
 - Valider sur iPhone et iPad réels, sons compris.
